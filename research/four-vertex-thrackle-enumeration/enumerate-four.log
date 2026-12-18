@@ -1,0 +1,8 @@
+edges=1 graphs=6 rotations=6 accepted=6 graphs_accepted=6
+edges=2 graphs=15 rotations=18 accepted=18 graphs_accepted=15
+edges=3 graphs=20 rotations=36 accepted=36 graphs_accepted=20
+edges=4 graphs=15 rotations=60 accepted=24 graphs_accepted=12
+edges=5 graphs=6 rotations=96 accepted=0 graphs_accepted=0
+edges=6 graphs=1 rotations=128 accepted=0 graphs_accepted=0
+reason=all nonempty simple endpoint graphs and reduced rotations enumerated
+elapsed_seconds=0.010
