@@ -27,3 +27,9 @@ Compile the frozen Target.lean before checking BoundaryOrbit.lean in
 the pinned environment. Lean 4.35.0 passed at trust level zero with
 warnings treated as errors. The original additions are shared under
 CC BY 4.0.
+
+## Face count of the reduced fan
+
+The fan construction has one spoke per station on a vertical segment. After suppressing private degree-two vertices and removing the pendant spoke tails, its rotation has one triangular face per vertical edge and one outer face. [Fan construction and its finite checks](https://github.com/lean4human/L4H-20261217-082230-1773-PlaneThrackleMaximumByFiniteEnumeration/issues/3#issuecomment-7831786347)
+
+`FanBoundary.lean` checks the reduced face successor. Its face code is constant along the successor, visits every dart in the identified face within the finite cutoff, and takes exactly one value for each triangle and the outer face. With five stations, the four triangular cycles have length three and the outer cycle has length six. Run `lean --trust=0 -DwarningAsError=true FanBoundary.lean` with the pinned Mathlib environment. The link from the full padded certificate to this reduced rotation still needs a Lean proof.
